@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A fun emoji-based memory card matching game built with HTML, CSS, and JavaScript.">
+    <meta name="author" content="Vaibhav">
+    <meta name="keywords" content="memory game, card game, emoji game, javascript game">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🃏 Memory Card Game</h1>
+
+    <div class="info" id="info-bar">
+        <span>Moves: <strong id="moves">0</strong></span>
+        <span>Pairs Found: <strong id="pairs">0</strong> / 8</span>
+        <button id="restart-btn" onclick="restartGame()">Restart</button>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <div class="message" id="message"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
